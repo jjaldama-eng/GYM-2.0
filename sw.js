@@ -1,5 +1,5 @@
 // Cambia el número de versión cada vez que actualices la app.
-const V = 'gimnasio-v8';
+const V = 'gimnasio-v9';
 const A = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
